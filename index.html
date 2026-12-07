@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sıraç Tente (siractente.com) | Kıbrıs Tente & Pergola Sistemleri</title>
+    <!-- Site Tasarımı: Burak Yılmaz | yilmazburak130@gmail.com -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+    <!-- SEO ve Sosyal Medya Önizleme -->
+    <meta name="description" content="Kıbrıs'ın lider tente ve pergola sistemleri firması — bioklimatik tente, pergola, cam sistemleri ve daha fazlası. Ücretsiz keşif ve tasarım planlaması.">
+    <meta name="keywords" content="Kıbrıs tente, Kıbrıs pergola, tente sistemleri, pergola sistemleri, bioklimatik tente, cam sistemleri, gölgelendirme, Sıraç Tente">
+    <meta property="og:title" content="Sıraç Tente | Kıbrıs Tente & Pergola Sistemleri">
+    <meta property="og:description" content="Kıbrıs'ın lider tente ve pergola sistemleri firması. Ücretsiz keşif ve tasarım planlaması.">
+    <meta property="og:image" content="images/logo.webp">
+    <meta property="og:type" content="website">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ink: {
+                            50: '#f7f7f5',
+                            100: '#ececea',
+                            400: '#9a9c93',
+                            700: '#34362f',
+                            900: '#1c1e1a',
+                            950: '#101110'
+                        },
+                        warm: {
+                            50: '#fffbf2',
+                            100: '#fef3d0',
+                            200: '#fde89a',
+                            800: '#7a5c1e',
+                            900: '#4a3610'
+                        },
+                        gold: {
+                            400: '#f0c040',
+                            500: '#d4a017',
+                            600: '#b8860b'
+                        }
+                    },
+                    fontFamily: {
+                        display: ['Manrope', 'sans-serif'],
+                        body: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .font-display { font-family: 'Manrope', sans-serif; }
+        .eyebrow { display:flex; align-items:center; gap:0.6rem; }
+        .eyebrow::before { content:''; width:22px; height:1px; background:currentColor; display:inline-block; }
+        img { -webkit-user-drag: none; user-drag: none; }
+        #modal img { pointer-events: auto; }
+        #modal { display:none; }
+        #modal.active { display:flex; }
+
+        /* Parallax */
+        #urunler {
+            position: relative;
+            overflow: hidden;
+        }
+        .parallax-bg {
+            position: absolute;
+            inset: -30% 0;
+            background-image: url('images/kapak.webp');
+            background-size: cover;
+            background-position: center;
+            will-change: transform;
+        }
+        .parallax-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(255, 251, 242, 0.93);
+        }
+        .parallax-content {
+            position: relative;
+            z-index: 10;
+        }
+    </style>
+</head>
+<body class="bg-warm-50 text-ink-900 overflow-x-hidden font-body">
+
+    <!-- NAVİGASYON -->
+    <nav class="fixed top-0 left-0 w-full bg-warm-900/95 backdrop-blur-md z-50 border-b border-gold-600/30">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 py-3 flex justify-between items-center">
+            <a href="#">
+                <img src="images/logo.webp" alt="Sıraç Tente" class="h-12 md:h-20 w-auto object-contain">
+            </a>
+            
+            <!-- Masaüstü Linkler -->
+            <div class="hidden md:flex space-x-10 text-xs font-semibold uppercase tracking-widest text-warm-100/80">
+                <a href="#" class="border-b border-transparent hover:border-gold-400 hover:text-gold-400 transition pb-1">Ana Sayfa</a>
+                <a href="#urunler" class="border-b border-transparent hover:border-gold-400 hover:text-gold-400 transition pb-1">Sistemlerimiz</a>
+                <a href="#kesif" class="border-b border-transparent hover:border-gold-400 hover:text-gold-400 transition pb-1">Ücretsiz Keşif</a>
+            </div>
+
+            <div class="flex items-center gap-3">
+                <a href="tel:+905488505855" class="bg-gold-500 text-ink-950 px-3 md:px-6 py-2 md:py-2.5 rounded-sm font-bold text-[10px] md:text-xs uppercase tracking-widest hover:bg-gold-400 transition">Hemen Ara</a>
+                
+                <!-- Mobil Hamburger Butonu -->
+                <button id="menu-btn" onclick="toggleMenu()" class="md:hidden text-white p-1 focus:outline-none" aria-label="Menü">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobil Menü İçeriği -->
+        <div id="mobile-menu" class="hidden md:hidden bg-warm-900 border-t border-gold-600/20 px-6 py-4 space-y-4 text-xs font-semibold uppercase tracking-widest text-warm-100">
+            <a href="#" onclick="toggleMenu()" class="block hover:text-gold-400 py-1">Ana Sayfa</a>
+            <a href="#urunler" onclick="toggleMenu()" class="block hover:text-gold-400 py-1">Sistemlerimiz</a>
+            <a href="#kesif" onclick="toggleMenu()" class="block hover:text-gold-400 py-1">Ücretsiz Keşif</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="min-h-screen flex items-center relative text-white pt-24 pb-12 overflow-hidden bg-warm-950">
+        <div class="absolute inset-0 z-0 flex items-center justify-center">
+            <img src="images/kapak.webp" class="w-full h-full object-contain md:object-cover" alt="Sıraç Tente Kıbrıs">
+            <div class="absolute inset-0 bg-black/50"></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 w-full relative z-10" data-aos="fade-up" data-aos-duration="900">
+            <div class="max-w-2xl">
+                <span class="eyebrow text-gold-400 font-semibold uppercase tracking-[0.2em] text-[10px] md:text-xs">Kıbrıs Tente & Pergola Sistemleri</span>
+                <h1 class="font-display text-3xl sm:text-4xl md:text-6xl font-light mt-4 md:mt-6 leading-tight tracking-tight">Doğayla İç İçe, <br><span class="font-bold text-gold-400">Konforlu Alanlar</span></h1>
+                <p class="mt-4 md:mt-6 text-sm md:text-lg text-white/80 font-light leading-relaxed max-w-lg">Sıraç Tente ve Gölgelendirme Sistemleri ile evinizi ve işletmenizi dört mevsim huzur bulacağınız modern bir yaşam alanına dönüştürün.</p>
+                <div class="mt-8 md:mt-10">
+                    <a href="#urunler" class="border border-gold-400 text-gold-400 font-semibold px-6 md:px-8 py-3.5 md:py-4 inline-block uppercase tracking-widest text-xs hover:bg-gold-400 hover:text-ink-950 transition">Modelleri Keşfet</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SÜTUNLAR -->
+    <section class="bg-white py-12 md:py-20 border-b border-warm-100">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-3 gap-8 md:gap-12">
+            <div data-aos="fade-up" class="border-t-2 border-gold-500 pt-6">
+                <span class="font-display text-xs text-ink-400 font-semibold">01</span>
+                <svg class="w-7 h-7 text-gold-500 mt-3 mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4-2-7-6-7-11a7 7 0 0 1 14 0c0 5-3 9-7 11Z"/><path d="M12 21V10"/></svg>
+                <h3 class="text-base font-display font-bold text-ink-900 uppercase tracking-wide">Organik Uyum</h3>
+                <p class="text-ink-700/80 text-sm mt-2 leading-relaxed font-light">Mekanınızın mimari ogeleriyle ve doğal dokusuyla tamamen uyum sağlayan estetik renk tonları ve sürdürülebilir malzemeler.</p>
+            </div>
+            <div data-aos="fade-up" class="border-t-2 border-gold-500 pt-6">
+                <span class="font-display text-xs text-ink-400 font-semibold">02</span>
+                <svg class="w-7 h-7 text-gold-500 mt-3 mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="4.2" y1="4.2" x2="6.3" y2="6.3"/><line x1="17.7" y1="17.7" x2="19.8" y2="19.8"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/><line x1="4.2" y1="19.8" x2="6.3" y2="17.7"/><line x1="17.7" y1="6.3" x2="19.8" y2="4.2"/></svg>
+                <h3 class="text-base font-display font-bold text-ink-900 uppercase tracking-wide">Akıllı İklimlendirme</h3>
+                <p class="text-ink-700/80 text-sm mt-2 leading-relaxed font-light">Güneş ışınlarını, rüzgarı ve havayı tam kontrol eden bioklimatik alüminyum panellerle doğal ferahlık.</p>
+            </div>
+            <div data-aos="fade-up" class="border-t-2 border-gold-500 pt-6">
+                <span class="font-display text-xs text-ink-400 font-semibold">03</span>
+                <svg class="w-7 h-7 text-gold-500 mt-3 mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13v-3a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3"/><path d="M3 13h18v4a1 1 0 0 1-1 1h-2v2h-2v-2H8v2H6v-2H4a1 1 0 0 1-1-1z"/></svg>
+                <h3 class="text-base font-display font-bold text-ink-900 uppercase tracking-wide">Üstün Yaşam Kalitesi</h3>
+                <p class="text-ink-700/80 text-sm mt-2 leading-relaxed font-light">Uzaktan kumandalı sessiz motor ve entegre LED aydınlatmalar ile maksimum dış mekan konforu.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SİSTEMLER — PARALLAX -->
+    <section id="urunler" class="py-16 md:py-24">
+        <div class="parallax-bg" id="parallaxBg"></div>
+        <div class="parallax-overlay"></div>
+        <div class="parallax-content max-w-7xl mx-auto px-6">
+            <div class="max-w-xl mb-12 md:mb-20" data-aos="fade-up">
+                <span class="eyebrow text-gold-500 font-semibold text-xs uppercase tracking-[0.2em]">Katalog</span>
+                <h2 class="text-2xl md:text-4xl font-display font-light mt-4 text-ink-900 tracking-tight">Kıbrıs'ın En İyi <span class="font-bold">Tente & Pergola Sistemleri</span></h2>
+            </div>
+            <div id="urunler-container" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 bg-transparent"></div>
+        </div>
+    </section>
+
+    <!-- GALERİ MODAL -->
+    <div id="modal" class="fixed inset-0 z-[100] items-center justify-center bg-black/80 backdrop-blur-sm p-4" onclick="modalKapat(event)">
+        <div class="relative bg-white max-w-4xl w-full rounded-xl overflow-hidden shadow-2xl" onclick="event.stopPropagation()">
+            <button onclick="modalKapat()" class="absolute top-3 right-3 z-20 bg-black/50 text-white rounded-full w-8 h-8 flex items-center justify-center text-base font-bold hover:bg-black/80 transition">✕</button>
+            <div class="relative min-h-[250px] flex items-center justify-center bg-ink-950">
+                <img id="modal-img" src="" class="w-full max-h-[60vh] md:max-h-[70vh] object-contain">
+                <button onclick="galeriGec(-1)" id="btn-prev" class="absolute left-2 top-1/2 -translate-y-1/2 bg-black/50 text-white rounded-full w-9 h-9 flex items-center justify-center text-xl hover:bg-black/80 transition">‹</button>
+                <button onclick="galeriGec(1)" id="btn-next" class="absolute right-2 top-1/2 -translate-y-1/2 bg-black/50 text-white rounded-full w-9 h-9 flex items-center justify-center text-xl hover:bg-black/80 transition">›</button>
+            </div>
+            <div class="p-4 md:p-5 border-t border-warm-100">
+                <h3 id="modal-baslik" class="font-display font-bold text-ink-900 text-base md:text-lg"></h3>
+                <div id="modal-thumbnails" class="flex gap-2 mt-3 overflow-x-auto pb-1"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- KEŞİF FORMU -->
+    <section id="kesif" class="bg-warm-100 text-ink-900 py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+            <div data-aos="fade-right">
+                <span class="eyebrow text-gold-600 font-semibold text-xs uppercase tracking-[0.2em]">Ücretsiz Hizmet</span>
+                <h2 class="text-2xl md:text-4xl font-display font-light tracking-tight mt-4 md:mt-6 text-warm-900">Ücretsiz Keşif ve <span class="font-bold text-gold-600">Tasarım Planlaması</span></h2>
+                <p class="text-ink-700/80 mt-4 md:mt-6 text-sm md:text-base leading-relaxed font-light">Uzman mimari ekibimiz alanınızı yerinde inceler; güneşin açısına, rüzgar yönüne ve bahçenizin/terasınızın dokusuna en uygun konfor projesini ücretsiz olarak tasarlar.</p>
+                
+                <div class="mt-6 md:mt-8 p-4 md:p-5 border border-gold-500/40 bg-white inline-block rounded-lg shadow-sm w-full sm:w-auto">
+                    <p class="text-gold-600 font-medium text-xs uppercase tracking-widest mb-3">Doğrudan İletişim Kanalları</p>
+                    <a href="tel:+905488505855" class="flex items-center gap-2.5 text-sm md:text-base font-display font-bold text-ink-900 hover:text-gold-600 transition">
+                        <svg class="w-4 h-4 text-gold-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.82a16 16 0 0 0 6.29 6.29l.97-.97a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        +90 (548) 850 58 55
+                    </a>
+                    <a href="tel:+905338255599" class="flex items-center gap-2.5 text-sm md:text-base font-display font-bold text-ink-900 hover:text-gold-600 transition mt-2">
+                        <svg class="w-4 h-4 text-gold-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.82a16 16 0 0 0 6.29 6.29l.97-.97a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        +90 (533) 825 55 99
+                    </a>
+                    <a href="mailto:info@siractente.com" class="flex items-center gap-2.5 text-sm md:text-base font-display font-bold text-ink-900 hover:text-gold-600 transition mt-2.5 pt-2.5 border-t border-warm-100">
+                        <svg class="w-4 h-4 text-gold-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        info@siractente.com
+                    </a>
+                </div>
+            </div>
+            
+            <div class="bg-white text-ink-900 p-6 md:p-8 shadow-lg rounded-xl border border-warm-200" data-aos="fade-left">
+                <h3 class="text-xl md:text-2xl font-display font-bold tracking-tight text-ink-900">Ücretsiz Tasarım Formu</h3>
+                <p class="text-ink-700/60 text-xs mt-1 font-light">Bilgilerinizi bırakın, hayalinizdeki yaşam alanını planlamak için sizi arayalım.</p>
+                <form class="mt-6 space-y-4 md:space-y-5" onsubmit="formGonder(event)">
+                    <input type="text" placeholder="Adınız Soyadınız" class="w-full px-1 py-3 bg-transparent border-b border-warm-200 focus:outline-none focus:border-gold-500 font-medium text-sm text-ink-900" required>
+                    <input type="tel" placeholder="Telefon Numaranız" class="w-full px-1 py-3 bg-transparent border-b border-warm-200 focus:outline-none focus:border-gold-500 font-medium text-sm text-ink-900" required>
+                    <button type="submit" class="w-full bg-gold-500 hover:bg-gold-400 text-ink-950 font-bold py-3.5 md:py-4 transition cursor-pointer uppercase tracking-widest text-xs rounded-sm">Keşif ve Tasarım Randevusu Al</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-warm-900 text-warm-100/70">
+        <div class="max-w-7xl mx-auto px-6 py-12 md:py-16 grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 border-b border-gold-600/20">
+            <div>
+                <img src="images/logo.webp" alt="Sıraç Tente" class="h-14 w-auto object-contain mb-3">
+                <p class="text-xs mt-3 text-warm-100/50 leading-relaxed font-light max-w-xs">Kıbrıs'ın lider tente ve pergola sistemleri firması — dış mekan gölgelendirme çözümleri.</p>
+                <div class="mt-5 pt-5 border-t border-gold-600/20 max-w-xs">
+                    <p class="text-[11px] uppercase tracking-widest text-gold-400 font-semibold mb-2">
+                        Adres
+                    </p>
+                    <p class="text-sm text-warm-100/70 leading-relaxed">
+                        SULTAN BABA CADDESİ NO:2<br>
+                        ÖZEL SANAYİ BÖLGESİNDE<br>
+                        Alayköy/Lefkoşa
+                    </p>
+                </div>
+            </div>
+            <div>
+                <p class="text-warm-100 text-xs font-semibold uppercase tracking-widest mb-4">Hızlı Bağlantılar</p>
+                <div class="flex flex-col space-y-3 text-sm font-light">
+                    <a href="#urunler" class="hover:text-gold-400 transition">Sistemlerimiz</a>
+                    <a href="#kesif" class="hover:text-gold-400 transition">Ücretsiz Keşif</a>
+                    <a href="tel:+905488505855" class="hover:text-gold-400 transition">+90 (548) 850 58 55</a>
+                    <a href="tel:+905338255599" class="hover:text-gold-400 transition">+90 (533) 825 55 99</a>
+                    <a href="mailto:info@siractente.com" class="hover:text-gold-400 transition">info@siractente.com</a>
+                </div>
+            </div>
+            <div>
+                <p class="text-warm-100 text-xs font-semibold uppercase tracking-widest mb-4">Bizi Takip Edin</p>
+                <div class="flex flex-col space-y-3 text-sm font-light">
+                    <a href="https://wa.me/905488505855" target="_blank" class="flex items-center gap-3 hover:text-gold-400 transition">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.713-1.457L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.625 1.451 5.436 0 9.851-4.388 9.854-9.779.002-2.611-1.013-5.067-2.859-6.915C16.375 2.063 13.935 1.048 11.33 1.048c-5.44 0-9.859 4.39-9.863 9.782-.002 1.822.466 3.49 1.354 4.965l-1.011 3.693 3.838-.987z"/></svg>
+                        WhatsApp
+                    </a>
+                    <a href="https://www.instagram.com/siractente?utm_source=qr&igsh=Ym1xZWtuZjNpc3Fr" target="_blank" class="flex items-center gap-3 hover:text-gold-400 transition">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor" stroke="none"/></svg>
+                        Instagram
+                    </a>
+                    <a href="https://www.facebook.com/profile.php?id=61591884295000&rdid=5vWPDFgR9zQQULUJ&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1B7W3d8JZr%2F" target="_blank" class="flex items-center gap-3 hover:text-gold-400 transition">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M14.5 8.5h-1.2a1.5 1.5 0 0 0-1.5 1.5v1.5H10v2h1.8V18h2v-4.5h1.7l.3-2h-2V10c0-.4.3-.7.7-.7h1.2Z" fill="currentColor" stroke="none"/></svg>
+                        Facebook
+                    </a>
+                    <a href="https://www.google.com/maps/place/siractente+ve+gölgelendirme+sistemleri/@35.2099117,33.2718935,689m/data=!3m2!1e3!4b1!4m14!1m7!3m6!1s0x14de11adbc517c0f:0x4f410f3a933bf37f!2ssiractente+ve+gölgelendirme+sistemleri!8m2!3d35.2099073!4d33.2744684!16s%2Fg%2F11zh4snk1y!3m5!1s0x14de11adbc517c0f:0x4f410f3a933bf37f!8m2!3d35.2099073!4d33.2744684!16s%2Fg%2F11zh4snk1y?authuser=1&entry=ttu&g_ep=EgoyMDI2MDcyMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="flex items-center gap-3 hover:text-gold-400 transition">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M12 21s7-7.58 7-12a7 7 0 1 0-14 0c0 4.42 7 12 7 12Z"/><circle cx="12" cy="9" r="2.3"/></svg>
+                        Google Haritalar
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 py-6 text-xs text-warm-100/40 font-light">
+            <p>© 2026 Sıraç Tente ve Gölgelendirme Sistemleri. Tüm Hakları Saklıdır. | <a href="gizlilik.html" class="hover:text-warm-100/60 transition underline">Gizlilik Politikası</a></p>
+            <p class="mt-1">Site Tasarımı: <a href="mailto:yilmazburak130@gmail.com" class="hover:text-warm-100/60 transition underline">Burak Yılmaz</a></p>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP BUTONU -->
+    <a href="https://wa.me/905488505855?text=Merhaba,%20Sıraç%20Tente%20sistemleriniz%20hakkında%20bilgi%20almak%20istiyorum." target="_blank" class="fixed bottom-6 right-6 bg-[#25D366] text-white p-3.5 md:p-4 rounded-full shadow-lg hover:scale-105 transition-transform duration-300 z-50 flex items-center justify-center group" aria-label="WhatsApp">
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.713-1.457L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.625 1.451 5.436 0 9.851-4.388 9.854-9.779.002-2.611-1.013-5.067-2.859-6.915C16.375 2.063 13.935 1.048 11.33 1.048c-5.44 0-9.859 4.39-9.863 9.782-.002 1.822.466 3.49 1.354 4.965l-1.011 3.693 3.838-.987z"/></svg>
+        <span class="hidden md:block absolute right-16 bg-ink-950 text-white font-medium px-4 py-2 text-xs whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none tracking-wide uppercase">WhatsApp Teklif Hattı</span>
+    </a>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true, duration: 700 });
+
+        // ===== MOBİL MENÜ TETİKLEYİCİSİ =====
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // ===== PARALLAX =====
+        window.addEventListener('scroll', () => {
+            const bg = document.getElementById('parallaxBg');
+            if (!bg) return;
+            const section = document.getElementById('urunler');
+            const rect = section.getBoundingClientRect();
+            const scrolled = -rect.top * 0.3;
+            bg.style.transform = `translateY(${scrolled}px)`;
+        });
+
+        // ===== FORM WP =====
+        function formGonder(e) {
+            e.preventDefault();
+            const ad = e.target[0].value.trim();
+            const tel = e.target[1].value.trim();
+            const mesaj =
+                '%F0%9F%97%93%EF%B8%8F *YENİ RANDEVU TALEBİ*%0A' +
+                '━━━━━━━━━━━━━━━━%0A' +
+                '%F0%9F%91%A4 *Ad Soyad:* ' + encodeURIComponent(ad) + '%0A' +
+                '%F0%9F%93%9E *Telefon:* ' + encodeURIComponent(tel) + '%0A' +
+                '━━━━━━━━━━━━━━━━%0A' +
+                '%F0%9F%8C%90 *Kaynak:* Sıraç Tente Web Sitesi%0A' +
+                '%F0%9F%93%8B *Talep:* Ücretsiz Keşif ve Tasarım Randevusu';
+            window.open('https://wa.me/905488505855?text=' + mesaj, '_blank');
+        }
+
+        // ===== GLOBAL SAKLAMA ALANI =====
+        let globalUrunlerListesi = [];
+        let aktifGorsel = 0;
+        let aktifGaleri = [];
+        let aktifVideo = null;
+
+        function modalAc(index) {
+            const urun = globalUrunlerListesi[index];
+            if(!urun) return;
+
+            aktifGaleri = urun.galeri && urun.galeri.length > 0 ? urun.galeri : [urun.gorsel];
+            aktifVideo = urun.video || null;
+            aktifGorsel = 0;
+            gorselGoster();
+            document.getElementById('modal-baslik').textContent = urun.ad;
+            document.getElementById('modal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function modalKapat(e) {
+            if (!e || e.target === document.getElementById('modal')) {
+                const video = document.getElementById('modal-video');
+                if (video) { video.pause(); video.remove(); }
+                const img = document.getElementById('modal-img');
+                img.style.display = '';
+                document.getElementById('btn-prev').style.display = '';
+                document.getElementById('btn-next').style.display = '';
+                document.getElementById('modal').classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        }
+
+        function galeriGec(yon) {
+            aktifGorsel = (aktifGorsel + yon + aktifGaleri.length) % aktifGaleri.length;
+            gorselGoster();
+        }
+
+        function gorselGoster() {
+            const eskiVideo = document.getElementById('modal-video');
+            if (eskiVideo) { eskiVideo.pause(); eskiVideo.remove(); }
+            const img = document.getElementById('modal-img');
+            img.style.display = '';
+            img.src = aktifGaleri[aktifGorsel];
+            document.getElementById('btn-prev').style.display = '';
+            document.getElementById('btn-next').style.display = '';
+
+            const thumbs = document.getElementById('modal-thumbnails');
+            let thumbHTML = aktifGaleri.map((src, i) =>
+                `<img src="${src}" onclick="aktifGorsel=${i};gorselGoster()" class="h-12 w-16 md:h-14 md:w-20 object-cover rounded cursor-pointer border-2 transition ${i === aktifGorsel ? 'border-gold-500' : 'border-transparent opacity-60 hover:opacity-100'}" onerror="this.style.display='none'">`
+            ).join('');
+
+            if (aktifVideo) {
+                thumbHTML += `
+                    <div onclick="videoGoster()" class="h-12 w-16 md:h-14 md:w-20 bg-ink-900 rounded cursor-pointer border-2 border-transparent hover:border-gold-500 flex items-center justify-center flex-shrink-0 opacity-60 hover:opacity-100 transition" title="Videoyu Oynat">
+                        <svg class="w-5 h-5 md:w-6 md:h-6 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    </div>
+                `;
+            }
+            thumbs.innerHTML = thumbHTML;
+        }
+
+        function videoGoster() {
+            if (!aktifVideo) return;
+
+            const img = document.getElementById('modal-img');
+            img.style.display = 'none';
+            document.getElementById('btn-prev').style.display = 'none';
+            document.getElementById('btn-next').style.display = 'none';
+
+            const eskiVideo = document.getElementById('modal-video');
+            if (eskiVideo) eskiVideo.remove();
+
+            const video = document.createElement('video');
+            video.id = 'modal-video';
+            video.src = aktifVideo;
+            video.controls = true;
+            video.autoplay = true;
+            video.className = 'w-full max-h-[60vh] md:max-h-[70vh] bg-ink-950';
+            img.parentNode.insertBefore(video, img);
+        }
+
+        document.addEventListener('keydown', e => {
+            if (!document.getElementById('modal').classList.contains('active')) return;
+            if (e.key === 'ArrowRight') galeriGec(1);
+            if (e.key === 'ArrowLeft') galeriGec(-1);
+            if (e.key === 'Escape') modalKapat({ target: document.getElementById('modal') });
+        });
+
+        // ===== ÜRÜNLER YÜKLEME ARACI =====
+        async function urunleriYukle() {
+            const container = document.getElementById('urunler-container');
+            container.innerHTML = "";
+            try {
+                const response = await fetch('urunler.json?v=' + Date.now());
+                globalUrunlerListesi = await response.json();
+                
+                globalUrunlerListesi.forEach((urun, index) => {
+                    const yedekGorsel = `https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&sig=${index}`;
+                    container.innerHTML += `
+                        <div class="bg-white p-5 md:p-6 hover:bg-warm-50 transition-colors duration-300 cursor-pointer group rounded-sm shadow-sm" onclick="modalAc(${index})">
+                            <div class="h-48 md:h-56 bg-warm-100 relative mb-4 md:mb-5 overflow-hidden rounded-sm">
+                                <img src="${urun.gorsel}" alt="${urun.ad}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='${yedekGorsel}'">
+                                <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300 flex items-center justify-center">
+                                    <span class="text-white font-semibold text-[10px] md:text-xs uppercase tracking-widest opacity-0 group-hover:opacity-100 transition bg-black/50 px-3 py-1.5 md:px-4 md:py-2 rounded">Detayları Gör →</span>
+                                </div>
+                                ${urun.video ? '<div class="absolute top-3 right-3 bg-black/60 text-white rounded-full w-7 h-7 md:w-8 md:h-8 flex items-center justify-center"><svg class="w-3.5 h-3.5 md:w-4 md:h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>' : ''}
+                            </div>
+                            <span class="text-gold-600 text-[10px] md:text-[11px] font-semibold uppercase tracking-widest border-b border-gold-500 pb-0.5">${urun.kategori}</span>
+                            <h3 class="text-base md:text-lg font-display font-bold text-ink-900 mt-2 md:mt-3 tracking-tight">${urun.ad}</h3>
+                            <p class="text-ink-700/70 mt-1.5 md:mt-2 text-xs md:text-sm leading-relaxed font-light">${urun.aciklama}</p>
+                        </div>
+                    `;
+                });
+            } catch (error) {
+                container.innerHTML = "<p class='text-center text-red-500 col-span-3 bg-white p-6'>Ürün listesi yüklenemedi. Lütfen urunler.json dosyasının doğru yüklendiğinden emin olun.</p>";
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', urunleriYukle);
+    </script>
+</body>
+</html>

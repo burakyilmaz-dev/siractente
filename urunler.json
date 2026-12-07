@@ -1,0 +1,217 @@
+[
+  {
+    "id": 1,
+    "ad": "Bioklimatik Tente Sistemleri",
+    "kategori": "Alüminyum & Akıllı Sistemler",
+    "aciklama": "Kendi ekseninde dönen alüminyum panelleriyle su sızdırmazlığı, havalandırma ve gölgelendirmeyi bir arada sunan lüks akıllı sistem uygulamamız.",
+    "gorsel": "images/bioklimatik.webp",
+    "galeri": [
+      "images/bioklimatik.webp",
+      "images/bioklimatik2.webp",
+      "images/bioklimatik3.webp"
+    ]
+  },
+  {
+    "id": 2,
+    "ad": "Pergola Tente Sistemleri",
+    "kategori": "Katlanabilir Otomatik Sistemler",
+    "aciklama": "Uzaktan kumandalı, entegre LED aydınlatmalı ve high-end kumaş yapısıyla cafe ve teraslar için yaptığımız geniş alan kapatma projesi.",
+    "gorsel": "images/pergola-tente.webp",
+    "galeri": [
+      "images/pergola-tente.webp",
+      "images/pergola-tente2.webp",
+      "images/pergola-tente3.webp",
+      "images/pergola-tente4.webp",
+      "images/pergola-tente5.webp",
+      "images/pergola-tente6.webp",
+      "images/pergola-tente7.webp",
+      "images/pergola-tente8.webp",
+      "images/pergola-tente9.webp"
+    ]
+  },
+  {
+    "id": 3,
+    "ad": "Mafsallı Klasik Tente",
+    "kategori": "Klasik Gölgelendirme",
+    "aciklama": "Dışa doğru açılan mekanik kolları ile dükkan önleri ve ev balkonları için yaptığımız ekonomik ve uzun ömürlü çözüm.",
+    "gorsel": "images/mafsallitente.webp",
+    "galeri": [
+      "images/mafsallitente.webp",
+      "images/mafsallitente2.webp",
+      "images/mafsallitente3.webp",
+      "images/mafsallitente4.webp"
+    ]
+  },
+  {
+    "id": 4,
+    "ad": "Giyotin Cam Sistemleri",
+    "kategori": "Motorlu Cam Sistemleri",
+    "aciklama": "Dikey hareketli, uzaktan kumandalı otomatik cam sistemi.",
+    "gorsel": "images/giyotincam.webp",
+    "galeri": [
+      "images/giyotincam.webp",
+      "images/giyotincam2.webp",
+      "images/giyotincam3.webp"
+    ]
+  },
+  {
+    "id": 5,
+    "ad": "Sürgülü Cam Sistemleri",
+    "kategori": "Sürme Cam Sistemleri",
+    "aciklama": "Manzarayı bölmeyen yatay açılır lüks sürme cam sistemi.",
+    "gorsel": "images/surgulucam.webp",
+    "galeri": [
+      "images/surgulucam.webp",
+      "images/surgulucam2.webp",
+      "images/surgulucam3.webp"
+    ]
+  },
+  {
+    "id": 6,
+    "ad": "Hilal Garaj Yapıları",
+    "kategori": "Otopark Koruma Sistemleri",
+    "aciklama": "Araçları güneş, yağmur ve doludan koruyan modern garaj sistemi.",
+    "gorsel": "images/hilalgaraj.webp",
+    "galeri": [
+      "images/hilalgaraj.webp",
+      "images/hilalgaraj2.webp",
+      "images/hilalgaraj3.webp",
+      "images/hilalgaraj4.webp",
+      "images/hilalgaraj5.webp",
+      "images/hilalgaraj6.webp"
+    ]
+  },
+  {
+    "id": 7,
+    "ad": "Havuz Kapama Sistemleri",
+    "kategori": "Özel Mimari Çözümler",
+    "aciklama": "Dört mevsim kullanım sağlayan teleskopik havuz kapama sistemi.",
+    "gorsel": "images/havuzkapama.webp",
+    "galeri": [
+      "images/havuzkapama.webp",
+      "images/havuzkapama2.webp",
+      "images/havuzkapama3.webp"
+    ]
+  },
+  {
+    "id": 8,
+    "ad": "PVC Şeffaf Kapama",
+    "kategori": "Ekonomik Kış Bahçesi",
+    "aciklama": "Kafe ve teraslar için şeffaf PVC kapama sistemi.",
+    "gorsel": "images/pvckapama.webp",
+    "galeri": [
+      "images/pvckapama.webp",
+      "images/pvckapama2.webp",
+      "images/pvckapama3.webp"
+    ]
+  },
+  {
+    "id": 9,
+    "ad": "Profesyonel Şemsiye Sistemleri",
+    "kategori": "Mobil Gölgelendirme",
+    "aciklama": "Restoran ve işletmeler için büyük boy ticari şemsiye sistemi.",
+    "gorsel": "images/semsiye.webp",
+    "galeri": [
+      "images/semsiye.webp",
+      "images/semsiye2.webp",
+      "images/semsiye3.webp",
+      "images/semsiye4.webp",
+      "images/semsiye5.webp",
+      "images/semsiye6.webp"
+    ]
+  },
+  {
+    "id": 10,
+    "ad": "Zipli Kış Bahçesi",
+    "kategori": "Fermuarlı Sistemler",
+    "aciklama": "Rüzgar ve toza karşı koruma sağlayan otomatik zip perde sistemi.",
+    "gorsel": "images/zipli.webp",
+    "video": "images/zipli.mp4",
+    "galeri": [
+      "images/zipli.webp",
+      "images/zipli2.webp",
+      "images/zipli3.webp",
+      "images/zipli4.webp"
+      
+    ]
+  },
+  {
+    "id": 11,
+    "ad": "Körüklü Klasik Tente",
+    "kategori": "Dekoratif Tente",
+    "aciklama": "Mağaza ve işletmeler için estetik körüklü tente.",
+    "gorsel": "images/koruklutente.webp",
+    "galeri": [
+      "images/koruklutente.webp",
+      "images/koruklutente2.webp",
+      "images/koruklutente3.webp",
+      "images/koruklutente4.webp"
+    ]
+  },
+  {
+    "id": 12,
+    "ad": "Kamyon Çadır Sistemleri",
+    "kategori": "Endüstriyel Sistemler",
+    "aciklama": "Kamyon ve lojistik araçları için dayanıklı çadır ve raylı sistemleri.",
+    "gorsel": "images/kamyoncadir.webp",
+    "galeri": [
+      "images/kamyoncadir.webp",
+      "images/kamyoncadir2.webp",
+      "images/kamyoncadir3.webp",
+      "images/kamyoncadir4.webp",
+      "images/kamyoncadir5.webp",
+      "images/kamyoncadir6.webp",
+      "images/kamyoncadir7.webp",
+      "images/kamyoncadir8.webp",
+      "images/kamyoncadir9.webp",
+      "images/kamyoncadir10.webp",
+      "images/kamyoncadir11.webp",
+      "images/kamyoncadir12.webp",
+      "images/kamyoncadir13.webp",
+      "images/kamyoncadir14.webp",
+      "images/kamyoncadir15.webp"
+
+      
+    ]
+  },
+  {
+    "id": 13,
+    "ad": "Şaşırtmalı Pergola",
+    "kategori": "Modern Pergola",
+    "aciklama": "Mimari tasarımlı modern pergola sistemi.",
+    "gorsel": "images/sasirtmaliporgola.webp",
+    "galeri": [
+      "images/sasirtmaliporgola.webp",
+      "images/sasirtmaliporgola2.webp",
+      "images/sasirtmaliporgola3.webp"
+    ]
+  },
+  {
+    "id": 14,
+    "ad": "Karpuz Tente",
+    "kategori": "Dekoratif Çözümler",
+    "aciklama": "Butik işletmeler için dekoratif karpuz tente.",
+    "gorsel": "images/karpuztente.webp",
+    "galeri": [
+      "images/karpuztente.webp",
+      "images/karpuztente2.webp",
+      "images/karpuztente3.webp"
+    ]
+  },
+    {
+    "id": 15,
+    "ad": "Sabit Tente",
+    "kategori": "Dekoratif Çözümler",
+    "aciklama": "Bina girişleri, balkon, bahçe ve havuz kenarları için sabit gölgelendirme sistemi.",
+    "gorsel": "",
+    "galeri": []
+  },
+  {
+    "id": 16,
+    "ad": "Kasetli Tente",
+    "kategori": "Klasik Gölgelendirme",
+    "aciklama": "Mağaza önleri, oteller, kafeler ve konutlar için uygun gölgelendirme sistemi.",
+    "gorsel": "",
+    "galeri": []
+  }
+]
